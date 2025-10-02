@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "217101129397",
+    "project_id": "educational-app-df2ed",
+    "storage_bucket": "educational-app-df2ed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217101129397:android:11af188afcafaa2e9c90fc",
+        "android_client_info": {
+          "package_name": "com.example.educational_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBs0hqdOTYXD9-YQ97YfH6-sxH5RBRGkBM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
